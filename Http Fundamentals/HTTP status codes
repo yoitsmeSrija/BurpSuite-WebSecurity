@@ -1,0 +1,74 @@
+# HTTP Status Codes
+
+## 1. Introduction
+
+HTTP status codes are three-digit numbers returned by a web server to indicate the result of a client's request.
+
+They help users and developers understand whether a request was successful, redirected, or resulted in an error.
+
+## 2. Categories of HTTP Status Codes
+
+| Category | Meaning |
+|---|---|
+| 1xx | Informational |
+| 2xx | Success |
+| 3xx | Redirection |
+| 4xx | Client Error |
+| 5xx | Server Error |
+
+## 3. Common HTTP Status Codes
+
+### 1xx – Informational
+
+- 100 Continue – The server received the initial request information.
+- 101 Switching Protocols – The server agrees to switch protocols.
+
+### 2xx – Success
+
+- 200 OK – Request completed successfully.
+- 201 Created – A resource was successfully created.
+- 202 Accepted – Request accepted for processing.
+- 204 No Content – Request succeeded without response content.
+
+### 3xx – Redirection
+
+- 301 Moved Permanently – Resource has a permanent new location.
+- 302 Found – Temporary redirection.
+- 304 Not Modified – Cached resource can be reused.
+
+### 4xx – Client Errors
+
+- 400 Bad Request – Invalid request.
+- 401 Unauthorized – Authentication is required or has failed.
+- 403 Forbidden – Access is not permitted.
+- 404 Not Found – Requested resource does not exist.
+- 405 Method Not Allowed – HTTP method is not supported for the resource.
+- 429 Too Many Requests – Rate limit exceeded.
+
+### 5xx – Server Errors
+
+- 500 Internal Server Error – Unexpected server-side error.
+- 502 Bad Gateway – Invalid response from an upstream server.
+- 503 Service Unavailable – Server temporarily unavailable.
+- 504 Gateway Timeout – Upstream server did not respond in time.
+
+## 4. Importance in Burp Suite
+
+When analyzing traffic in Burp Suite, status codes help identify how the application responds to different requests.
+
+Examples:
+- 200: The request succeeded.
+- 302: The application redirected the browser.
+- 401: Authentication may be required.
+- 403: Access was denied.
+- 500: A server-side error occurred.
+
+A status code alone does not prove a vulnerability. It must be interpreted with the response content and application behavior.
+
+## 5. Key Learnings
+
+- Understood HTTP status code categories.
+- Learned commonly used status codes.
+- Understood how server responses can be analyzed in Burp Suite.
+- Learned that status codes provide useful information during security testing.
+
