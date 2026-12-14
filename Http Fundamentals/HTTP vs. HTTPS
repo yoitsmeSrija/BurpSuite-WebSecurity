@@ -1,0 +1,71 @@
+# HTTP vs HTTPS
+
+## 1. Introduction
+
+HTTP (Hypertext Transfer Protocol) is an application-layer protocol used for communication between web browsers and web servers.
+
+HTTPS (Hypertext Transfer Protocol Secure) is the secure version of HTTP. It uses TLS (Transport Layer Security) to encrypt communication between the browser and server.
+
+## 2. HTTP
+
+- Transfers information between a client and a server.
+- Data is generally transmitted without encryption.
+- Information can potentially be intercepted or modified during transmission.
+- Commonly uses port 80.
+
+Example:
+
+`http://example.com`
+
+## 3. HTTPS
+
+- Uses TLS to secure communication.
+- Encrypts transmitted data.
+- Helps protect sensitive information.
+- Provides server authentication through digital certificates.
+- Commonly uses port 443.
+
+Example:
+
+`https://example.com`
+
+## 4. Differences Between HTTP and HTTPS
+
+| Feature | HTTP | HTTPS |
+|---|---|---|
+| Security | Not encrypted | Encrypted using TLS |
+| Default Port | 80 | 443 |
+| Data Protection | Limited | Stronger protection |
+| Certificate | Not required | TLS certificate |
+| Communication | Plain HTTP | HTTP over TLS |
+
+## 5. What is TLS?
+
+TLS is a security protocol that protects data exchanged between clients and servers.
+
+It provides:
+- Confidentiality
+- Data integrity
+- Authentication
+
+## 6. Importance in Cybersecurity
+
+Understanding HTTP and HTTPS is important in penetration testing because security testers need to analyze how applications transmit information.
+
+Burp Suite allows authorized testers to inspect HTTP requests and responses, including HTTPS traffic after configuring its proxy certificate in the testing browser.
+
+## 7. Practical Understanding Using Burp Suite
+
+1. Open Burp Suite.
+2. Configure the browser to use Burp Proxy.
+3. Visit an authorized practice website.
+4. Observe the intercepted requests.
+5. Examine the request headers and response.
+
+## 8. Key Learnings
+
+- Understood the difference between HTTP and HTTPS.
+- Learned the purpose of TLS encryption.
+- Understood the importance of secure communication.
+- Learned how Burp Suite helps analyze web traffic.
+
