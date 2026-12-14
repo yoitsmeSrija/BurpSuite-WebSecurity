@@ -1,0 +1,89 @@
+# HTTP Methods
+
+## 1. Introduction
+
+HTTP methods define the type of action a client wants to perform on a resource hosted by a web server.
+
+They are used when browsers, applications and APIs communicate with servers.
+
+## 2. Common HTTP Methods
+
+### GET
+- Retrieves information from a server.
+- Usually does not modify server data.
+
+Example:
+`GET /products HTTP/1.1`
+
+### POST
+- Sends data to a server.
+- Commonly used for submitting forms and creating resources.
+
+Example:
+`POST /login HTTP/1.1`
+
+### PUT
+- Creates or replaces a resource at a specified location.
+
+Example:
+`PUT /users/10 HTTP/1.1`
+
+### PATCH
+- Updates part of an existing resource.
+
+Example:
+`PATCH /users/10 HTTP/1.1`
+
+### DELETE
+- Requests deletion of a resource.
+
+Example:
+`DELETE /users/10 HTTP/1.1`
+
+### HEAD
+- Similar to GET but requests only response headers, without the response body.
+
+### OPTIONS
+- Requests information about the communication options supported by a resource.
+- Can be used to identify supported HTTP methods.
+
+## 3. HTTP Method Comparison
+
+| Method | Purpose | Typical Usage |
+|---|---|---|
+| GET | Retrieve data | View a webpage |
+| POST | Submit data | Login form |
+| PUT | Replace resource | Update user profile |
+| PATCH | Partial update | Change username |
+| DELETE | Remove resource | Delete account |
+| HEAD | Retrieve headers | Check resource metadata |
+| OPTIONS | Discover options | API capability checks |
+
+## 4. Importance in Burp Suite
+
+Burp Suite allows testers to inspect and modify HTTP methods in intercepted requests.
+
+This helps security testers understand how an application handles different operations.
+
+For example:
+- Inspecting a GET request.
+- Examining a POST request.
+- Testing how an authorized lab application handles different methods.
+- Observing server responses.
+
+## 5. Security Considerations
+
+Incorrect HTTP method handling can introduce security weaknesses.
+
+Examples:
+- Unauthorized access to restricted operations.
+- Improper access control.
+- Unnecessary methods enabled on a server.
+
+## 6. Key Learnings
+
+- Understood common HTTP methods.
+- Learned their purpose and differences.
+- Understood how HTTP methods appear in Burp Suite requests.
+- Learned why method handling matters in web security.
+
