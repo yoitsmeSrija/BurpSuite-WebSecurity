@@ -1,0 +1,155 @@
+# HTTP Request and Response
+
+## 1. Introduction
+
+HTTP communication involves two main components:
+
+1. HTTP Request – A message sent by the client to the server.
+2. HTTP Response – A message returned by the server to the client.
+
+Burp Suite allows testers to inspect and analyze both components.
+
+## 2. HTTP Request Structure
+
+An HTTP request generally contains:
+
+- Request Line
+- Headers
+- Blank Line
+- Optional Message Body
+
+### Example HTTP Request
+
+```http
+GET /products HTTP/1.1
+Host: example.com
+User-Agent: Mozilla/5.0
+Accept: text/html
+Connection: keep-alive
+```
+
+### Request Components
+
+**Request Line**
+
+Contains:
+- HTTP Method
+- Requested Path
+- HTTP Version
+
+**Headers**
+
+Provide additional information about the request.
+
+Examples:
+- Host
+- User-Agent
+- Accept
+- Cookie
+- Content-Type
+- Authorization
+
+**Body**
+
+Contains data sent to the server, commonly in POST, PUT or PATCH requests.
+
+Example:
+
+```http
+POST /login HTTP/1.1
+Host: example.com
+Content-Type: application/x-www-form-urlencoded
+
+username=testuser&password=example
+```
+
+This is a fictional example. Never publish real credentials.
+
+## 3. HTTP Response Structure
+
+An HTTP response generally contains:
+
+- Status Line
+- Response Headers
+- Blank Line
+- Optional Response Body
+
+### Example HTTP Response
+
+```http
+HTTP/1.1 200 OK
+Content-Type: text/html
+Content-Length: 35
+
+<h1>Welcome to the website</h1>
+```
+
+### Response Components
+
+**Status Line**
+
+Contains:
+- HTTP version
+- Status code
+- Status message
+
+**Response Headers**
+
+Provide information about the server response.
+
+Examples:
+- Content-Type
+- Content-Length
+- Set-Cookie
+- Cache-Control
+- Server
+
+**Response Body**
+
+Contains the returned content, such as HTML, JSON or other data.
+
+## 4. Important HTTP Headers
+
+| Header | Purpose |
+|---|---|
+| Host | Identifies the target host |
+| User-Agent | Identifies the client software |
+| Cookie | Sends stored cookies |
+| Set-Cookie | Sets a cookie |
+| Content-Type | Specifies the data format |
+| Authorization | Carries authentication credentials or tokens |
+| Accept | Specifies acceptable response formats |
+| Cache-Control | Controls caching behavior |
+
+## 5. Cookies
+
+Cookies are small pieces of data stored by the browser.
+
+They are commonly used for:
+- Session management
+- User preferences
+- Authentication state
+
+Important cookie security attributes:
+
+- Secure
+- HttpOnly
+- SameSite
+- Expires / Max-Age
+
+## 6. Importance in Burp Suite
+
+Burp Suite allows testers to:
+- Inspect request methods and headers.
+- Examine cookies and parameters.
+- Analyze server responses.
+- Identify unexpected application behavior.
+- Understand how data moves between browser and server.
+
+## 7. Key Learnings
+
+- Understood HTTP request and response structures.
+- Learned the purpose of headers and message bodies.
+- Understood cookies and their security attributes.
+- Learned how Burp Suite helps inspect web communication.
+
